@@ -1,0 +1,6 @@
+{
+  "name": "Diagramly AI",
+  "description": "AI-powered visual diagramming, Mermaid Diagram-as-Code, and technical documentation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
